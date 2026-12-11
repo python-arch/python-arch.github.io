@@ -91,6 +91,7 @@
     .pub .authors { color: var(--muted); font-size: 14px; margin: 0 0 2px; }
     .pub .authors b { color: var(--text); font-weight: 600; }
     .pub .meta { color: var(--muted); font-size: 14px; font-style: italic; margin: 0 0 6px; }
+    .pub .summary { color: var(--muted); font-size: 14px; margin: 0 0 6px; }
     .pub .actions { display: flex; gap: 14px; font-size: 14px; }
     .note { color: var(--muted); font-size: 13px; margin-top: 8px; }
 
@@ -167,6 +168,20 @@
 
   <section id="publications">
     <h2>Publications</h2>
+
+    <article class="pub">
+      <span class="venue">Blog 2026</span>
+      <div>
+        <h3><a href="https://mbzuai-oryx.github.io/LoopedWSP/" style="color:inherit">Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</a></h3>
+        <p class="authors"><b>A. Elsayed*</b>, A. Heakl*, A. Shaker, F. Khan, S. Khan</p>
+        <p class="meta">Research Blog, Nov 2026</p>
+        <p class="summary">Instead of training, an LLM writes every weight of a small looped transformer by hand. It solves 100% of Maze-Hard (and 100&times;100 mazes) with as few as 928 weights &mdash; about 1,900&times; fewer than the best trained model &mdash; and reaches 100% on Sudoku-Extreme, Tower of Hanoi up to 20 disks, and GraphWalks up to 1M tokens, while gradient descent on the same architecture solves none of the mazes.</p>
+        <div class="actions">
+          <a href="https://mbzuai-oryx.github.io/LoopedWSP/">Blog</a>
+          <a href="https://github.com/mbzuai-oryx/LoopedWSP">Code</a>
+        </div>
+      </div>
+    </article>
 
     <article class="pub">
       <span class="venue">Preprint 2026</span>
